@@ -1,12 +1,13 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import cup from "@/public/cup.png";
 
 
 const drinks = [
-  { name: "Cappuccino", image: "/cup.png" },
-  { name: "Chai Latte", image: "/cup.png" },
-  { name: "Macchiato", image: "/cup.png" },
-  { name: "Expresso", image: "/cup.png" },
+  { name: "Cappuccino", image: cup.src },
+  { name: "Chai Latte", image: cup.src },
+  { name: "Macchiato", image: cup.src },
+  { name: "Expresso", image: cup.src },
 ];
 
 export default function Drinks() {

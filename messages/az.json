@@ -1,0 +1,11 @@
+{
+    "HomePage": {
+        "title": "Salam dünya!",
+        "hero":{
+            "subtitle": "Bənzinizin gündələrini əhatə edən",
+            "title": "Coffee",
+            "description": "Ən yaxşı kofeyi başlamanızın ən yaxşı yolu kofe içməkdir. Ən yaxşı kofe tadlarınızı tapın. Biz müştərilərimiz üçün ən yaxşıyıq.",
+            "button": "Sifariş et"
+        }
+    }
+}

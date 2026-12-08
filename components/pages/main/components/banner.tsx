@@ -1,24 +1,27 @@
 import { Button } from "@/components/ui/button";
+import coffeeImage from "@/public/coffee_image.png";
+import { useTranslations } from "next-intl";
 
 
 export default function Banner() {
+  const t = useTranslations("HomePage.hero");
   return (
     <section
       id="home"
       className="relative flex h-screen items-center bg-cover bg-center"
-      style={{ backgroundImage: "url('/coffee_image.png')" }}
+      style={{ backgroundImage: `url(${coffeeImage.src})` }}
     >
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: "url('/overlay.png')" }}
       />
       <div className="relative z-10 px-10 text-white md:px-[10%]">
-        <p className="font-playfair text-xl md:text-2xl">We&apos;ve got your morning covered with</p>
-        <h1 className="font-script text-8xl leading-tight md:text-9xl">Coffee</h1>
+        <p className="font-playfair text-xl md:text-2xl">{t("subtitle")}</p>
+        <h1 className="font-script text-8xl leading-tight md:text-9xl">{t("title")}</h1>
         <p className="mb-8 max-w-md font-playfair text-sm text-white/90 md:text-base">
-          It is best to start your day with a cup of coffee. Discover the best flavours coffee you will ever have. We provide the best for our customers.
+          {t("description")}
         </p>
-        <Button href="#menu">Order Now</Button>
+        <Button href="#menu">{t("button")}</Button>
       </div>
     </section>
   );

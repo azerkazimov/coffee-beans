@@ -1,12 +1,13 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import coffeeBean from "@/public/coffee_bean.png";
 
 
 export default function Morning() {
   return (
     <section
       className="relative overflow-hidden bg-[#5c3510] bg-cover bg-center"
-      style={{ backgroundImage: "linear-gradient(rgba(92,53,16,.8), rgba(92,53,16,.8)), url('/coffee_bean.png')" }}
+      style={{ backgroundImage: `linear-gradient(rgba(92,53,16,.8), rgba(92,53,16,.8)), url(${coffeeBean.src})` }}
     >
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-10 py-20 md:grid-cols-2">
         <div className="text-white">

@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import coffeeCup from "@/public/coffee-cup.png";
 
 
 export default function Discover() {
@@ -13,7 +14,7 @@ export default function Discover() {
         <Button href="#features">Learn More</Button>
       </div>
       <div className="flex justify-center">
-        <Image src="/coffee-cup.png" alt="Cup made of coffee beans" width={460} height={400} className="h-auto w-full max-w-md" />
+        <Image src={coffeeCup.src} alt="Cup made of coffee beans" width={460} height={400} className="h-auto w-full max-w-md" />
       </div>
     </section>
   );

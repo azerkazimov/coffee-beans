@@ -1,0 +1,11 @@
+{
+    "HomePage": {
+        "title": "Hello world!",
+        "hero":{
+            "subtitle": "We've got your morning covered with",
+            "title": "Coffee",
+            "description": "It is best to start your day with a cup of coffee. Discover the best flavours coffee you will ever have. We provide the best for our customers.",
+            "button": "Order Now"
+        }
+    }
+}
